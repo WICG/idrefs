@@ -13,7 +13,7 @@ This includes:
 - Popovers (`popovertarget`)
 - Command Invokers (`commandfor`)
 - Interest Invokers (`interestfor`)
-- [`<template patchfor>`](https://github.com/whatwg/html/issues/11542)
+- [`<template for>`](https://github.com/whatwg/html/issues/11542)
 
 It is also a frequent use case in author web components as well, for example:
 - [`<wa-popover for>`](https://webawesome.com/docs/components/popover)
